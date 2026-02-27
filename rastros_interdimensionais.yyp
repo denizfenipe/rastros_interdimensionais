@@ -5,9 +5,11 @@
   "resources": [
     {"id":{"name":"obj_personagem_alternativo","path":"objects/obj_personagem_alternativo/obj_personagem_alternativo.yy",},"order":4,},
     {"id":{"name":"rm_fase00","path":"rooms/rm_fase00/rm_fase00.yy",},"order":2,},
+    {"id":{"name":"spr_saida","path":"sprites/spr_saida/spr_saida.yy",},"order":7,},
     {"id":{"name":"obj_bloco","path":"objects/obj_bloco/obj_bloco.yy",},"order":6,},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},"order":1,},
     {"id":{"name":"scr_geral","path":"scripts/scr_geral/scr_geral.yy",},"order":0,},
+    {"id":{"name":"obj_saida","path":"objects/obj_saida/obj_saida.yy",},"order":7,},
     {"id":{"name":"rm_fase01","path":"rooms/rm_fase01/rm_fase01.yy",},"order":3,},
     {"id":{"name":"obj_imagem_personagem","path":"objects/obj_imagem_personagem/obj_imagem_personagem.yy",},"order":5,},
     {"id":{"name":"spr_personagem_alternativo","path":"sprites/spr_personagem_alternativo/spr_personagem_alternativo.yy",},"order":5,},
