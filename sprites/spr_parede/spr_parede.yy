@@ -28,8 +28,8 @@
   "gridX": 0,
   "gridY": 0,
   "frames": [
-    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"3652eaf4-3060-49e5-b4ee-f22072c64de4",},
-    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"00f8a5d4-d081-47fa-a245-bacb2592f6cc",},
+    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"04aefa04-d0c0-4434-9baa-02c8eabb12c5",},
+    {"resourceType":"GMSpriteFrame","resourceVersion":"1.1","name":"c2c204d8-920e-48d3-8dcb-36389182f5e4",},
   ],
   "sequence": {
     "resourceType": "GMSequence",
@@ -46,8 +46,8 @@
     "moments": {"Keyframes":[],"resourceVersion":"1.0","resourceType":"KeyframeStore<MomentsEventKeyframe>",},
     "tracks": [
       {"resourceType":"GMSpriteFramesTrack","resourceVersion":"1.0","name":"frames","spriteId":null,"keyframes":{"Keyframes":[
-            {"id":"e240d0e6-ae4b-40ab-8a1f-5baa9bd07ec0","Key":0.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"3652eaf4-3060-49e5-b4ee-f22072c64de4","path":"sprites/spr_parede/spr_parede.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
-            {"id":"6e1adf55-7990-4e36-8e0d-e2a11872d01c","Key":1.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"00f8a5d4-d081-47fa-a245-bacb2592f6cc","path":"sprites/spr_parede/spr_parede.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"4a2637af-e395-4cae-bc84-725990fbc790","Key":0.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"04aefa04-d0c0-4434-9baa-02c8eabb12c5","path":"sprites/spr_parede/spr_parede.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"91be47e3-87cc-4b99-bb49-b73431c043df","Key":1.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"c2c204d8-920e-48d3-8dcb-36389182f5e4","path":"sprites/spr_parede/spr_parede.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
           ],"resourceVersion":"1.0","resourceType":"KeyframeStore<SpriteFrameKeyframe>",},"trackColour":0,"inheritsTrackColour":true,"builtinName":0,"traits":0,"interpolation":1,"tracks":[],"events":[],"isCreationTrack":false,"modifiers":[],},
     ],
     "visibleRange": null,

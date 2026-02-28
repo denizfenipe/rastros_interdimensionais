@@ -151,6 +151,7 @@
         {"resourceType":"GMRInstance","resourceVersion":"1.0","name":"inst_3E6DF84F","properties":[],"isDnd":false,"objectId":{"name":"obj_parede_alternativa","path":"objects/obj_parede_alternativa/obj_parede_alternativa.yy",},"inheritCode":false,"hasCreationCode":false,"colour":4294967295,"rotation":0.0,"scaleX":1.0,"scaleY":1.0,"imageIndex":0,"imageSpeed":1.0,"inheritedItemId":null,"frozen":false,"ignore":false,"inheritItemSettings":false,"x":224.0,"y":544.0,},
         {"resourceType":"GMRInstance","resourceVersion":"1.0","name":"inst_43909116","properties":[],"isDnd":false,"objectId":{"name":"obj_parede_alternativa","path":"objects/obj_parede_alternativa/obj_parede_alternativa.yy",},"inheritCode":false,"hasCreationCode":false,"colour":4294967295,"rotation":0.0,"scaleX":1.0,"scaleY":1.0,"imageIndex":0,"imageSpeed":1.0,"inheritedItemId":null,"frozen":false,"ignore":false,"inheritItemSettings":false,"x":160.0,"y":608.0,},
         {"resourceType":"GMRInstance","resourceVersion":"1.0","name":"inst_23ABE851","properties":[],"isDnd":false,"objectId":{"name":"obj_parede_alternativa","path":"objects/obj_parede_alternativa/obj_parede_alternativa.yy",},"inheritCode":false,"hasCreationCode":false,"colour":4294967295,"rotation":0.0,"scaleX":1.0,"scaleY":1.0,"imageIndex":0,"imageSpeed":1.0,"inheritedItemId":null,"frozen":false,"ignore":false,"inheritItemSettings":false,"x":96.0,"y":544.0,},
+        {"resourceType":"GMRInstance","resourceVersion":"1.0","name":"inst_6F62D3CF","properties":[],"isDnd":false,"objectId":{"name":"obj_parede_alternativa","path":"objects/obj_parede_alternativa/obj_parede_alternativa.yy",},"inheritCode":false,"hasCreationCode":false,"colour":4294967295,"rotation":0.0,"scaleX":1.0,"scaleY":1.0,"imageIndex":0,"imageSpeed":1.0,"inheritedItemId":null,"frozen":false,"ignore":false,"inheritItemSettings":false,"x":352.0,"y":352.0,},
       ],"visible":true,"depth":1,"userdefinedDepth":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritVisibility":true,"inheritSubLayers":true,"gridX":32,"gridY":32,"layers":[],"hierarchyFrozen":false,"effectEnabled":true,"effectType":null,"properties":[],},
     {"resourceType":"GMRInstanceLayer","resourceVersion":"1.0","name":"dimensao_normal","instances":[
         {"resourceType":"GMRInstance","resourceVersion":"1.0","name":"inst_1CA7890B_1_7_1","properties":[],"isDnd":false,"objectId":{"name":"obj_parede","path":"objects/obj_parede/obj_parede.yy",},"inheritCode":false,"hasCreationCode":false,"colour":4294967295,"rotation":0.0,"scaleX":1.0,"scaleY":1.0,"imageIndex":0,"imageSpeed":1.0,"inheritedItemId":null,"frozen":false,"ignore":false,"inheritItemSettings":false,"x":32.0,"y":672.0,},
@@ -466,6 +467,7 @@
     {"name":"inst_502BC346","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_73B3944D","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_564CDD23","path":"rooms/rm_fase10/rm_fase10.yy",},
+    {"name":"inst_6F62D3CF","path":"rooms/rm_fase10/rm_fase10.yy",},
   ],
   "inheritCreationOrder": false,
   "sequenceId": null,

@@ -50,9 +50,10 @@
     "children": [],
   },
   "RoomOrderNodes": [
+    {"roomId":{"name":"rm_fase10","path":"rooms/rm_fase10/rm_fase10.yy",},},
+    {"roomId":{"name":"rm_fase11","path":"rooms/rm_fase11/rm_fase11.yy",},},
     {"roomId":{"name":"rm_fase09","path":"rooms/rm_fase09/rm_fase09.yy",},},
     {"roomId":{"name":"rm_fase08","path":"rooms/rm_fase08/rm_fase08.yy",},},
-    {"roomId":{"name":"rm_fase10","path":"rooms/rm_fase10/rm_fase10.yy",},},
     {"roomId":{"name":"rm_fase07","path":"rooms/rm_fase07/rm_fase07.yy",},},
     {"roomId":{"name":"rm_fase06","path":"rooms/rm_fase06/rm_fase06.yy",},},
     {"roomId":{"name":"rm_fase04","path":"rooms/rm_fase04/rm_fase04.yy",},},
@@ -63,7 +64,6 @@
     {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"rm_fase00","path":"rooms/rm_fase00/rm_fase00.yy",},},
-    {"roomId":{"name":"rm_fase11","path":"rooms/rm_fase11/rm_fase11.yy",},},
   ],
   "Folders": [
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Animation Curves","folderPath":"folders/Animation Curves.yy","order":12,},
