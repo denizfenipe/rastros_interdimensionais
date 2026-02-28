@@ -15,7 +15,7 @@ if delay_movimento == false{
 		alarm[0] = global.tempo_delay
 		delay_movimento = true}
 	// se tiver bloco a frente e tiver espaço livre atrás do bloco
-	else if instance_place(x + 64, y, obj_bloco) != noone and place_free(x + 128, y){
+	else if instance_place(x + 64, y, obj_bloco) != noone and place_empty(x + 128, y){
 		instance_place(x + 64, y, obj_bloco).x += 64
 		x += 64
 		alarm[0] = global.tempo_delay
