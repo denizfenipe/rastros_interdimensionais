@@ -11,6 +11,8 @@ if direction == 180{
 	else if instance_place(x - 64, y + 64, obj_bloco) and not place_empty(x, y + 64){
 		instance_destroy(instance_place(x - 64, y + 64, obj_bloco))}}
 
+image_index = 1
+alarm[1] = global.tempo_delay
 alarm[0] = global.tempo_delay
 
 
