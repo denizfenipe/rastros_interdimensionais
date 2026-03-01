@@ -1,7 +1,7 @@
 {
   "resourceType": "GMRoom",
   "resourceVersion": "1.0",
-  "name": "rm_menu",
+  "name": "rm_final",
   "isDnd": false,
   "volume": 1.0,
   "parentRoom": null,
