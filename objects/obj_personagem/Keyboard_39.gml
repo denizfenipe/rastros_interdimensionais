@@ -19,7 +19,8 @@ if delay_movimento == false{
 		instance_place(x + 64, y, obj_bloco).x += 64
 		x += 64
 		alarm[0] = global.tempo_delay
-		delay_movimento = true}
+		delay_movimento = true
+		audio_play_sound(snd_empurrar_caixa, 10, false)}
 	// se não tiver espaço livre a frente e tiver espaço livre na diagonal e acima e se não estiver caindo
 	else if not place_free(x + 64, y) and place_free(x + 64, y - 64) and place_free(x, y - 64) and not place_free(x, y + 64){
 		x += 64
