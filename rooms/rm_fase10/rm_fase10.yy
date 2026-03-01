@@ -254,6 +254,7 @@
   "creationCodeFile": "",
   "inheritCode": false,
   "instanceCreationOrder": [
+    {"name":"inst_64AC9EA","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_1CA7890B_1_7_1","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_178A15C8_1_7_1","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_1B4CB7C8_1_7_1","path":"rooms/rm_fase10/rm_fase10.yy",},
@@ -370,7 +371,6 @@
     {"name":"inst_170F4176_1_7_1","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_566DDE26_1_7_1","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_140EF3A4_1_7_1","path":"rooms/rm_fase10/rm_fase10.yy",},
-    {"name":"inst_64AC9EA","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_65255EFD","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_5760E21D","path":"rooms/rm_fase10/rm_fase10.yy",},
     {"name":"inst_196723AF","path":"rooms/rm_fase10/rm_fase10.yy",},
